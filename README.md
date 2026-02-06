@@ -1,6 +1,6 @@
-# SMT Alarm Client
+# Alarm Client
 
-A modern desktop client for triggering and resolving alarms on SMT production lines. Connects to the SMT Alarm Monitor Server over TCP, with a dark-themed UI built on CustomTkinter.
+A modern desktop client for triggering and resolving alarms on production lines. Connects to the SMT Alarm Monitor Server over TCP, with a dark-themed UI built on CustomTkinter.
 
 ## Features
 
